@@ -1,3 +1,5 @@
+#Added background picture and Fonts
+
 import tkinter as tk
 import random
 from PIL import Image, ImageTk
